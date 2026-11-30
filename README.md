@@ -11,13 +11,13 @@ STEP 1: Install and import required libraries
 - Import the necessary modules.
 - Load the pretrained dslim/bert-base-NER model using the Hugging Face pipeline() function.
 - Configure the pipeline for Named Entity Recognition.
-STEP 2: Develop the NER processing function
+ STEP 2: Develop the NER processing function
 - Define an NER function to accept input text.
 - Pass the input text to the pretrained BERT model.
 - Extract entity labels, confidence scores, and character positions.
 - Implement a merge_tokens() helper function to combine split tokens into complete words.
 - Return the processed text and identified entities in dictionary format.
-STEP 3: Develop and deploy the Gradio interface
+ STEP 3: Develop and deploy the Gradio interface
 - Create an interactive interface using gr.Interface().
 - Use gr.Textbox() to accept user input.
 - Use gr.HighlightedText() to display recognized entities with highlighted labels.
