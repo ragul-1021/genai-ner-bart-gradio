@@ -16,5 +16,7 @@ To design and develop a prototype application for Named Entity Recognition (NER)
 ### PROGRAM:
 
 ### OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dbbdca11-d057-417c-af14-a34ce66aea95" />
+
 
 ### RESULT:
