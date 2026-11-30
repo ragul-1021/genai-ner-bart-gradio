@@ -19,7 +19,7 @@ STEP 2:Develop the NER processing function
 - Extract entity labels, confidence scores, and character positions.
 - Implement a merge_tokens() helper function to combine split tokens into complete words.
 - Return the processed text and identified entities in dictionary format.
-- 
+
 STEP 3:Develop and deploy the Gradio interface
 
 - Create an interactive interface using gr.Interface().
